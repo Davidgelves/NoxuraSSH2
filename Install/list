@@ -2,12 +2,12 @@
 #====================================================
 #	Dev. J DAVID AG
 #====================================================
-# Repo GitHub (usuario/repo y rama). Por defecto: Davidgelves/NoxuraSSH
+# Repo GitHub (usuario/repo y rama). Por defecto: Davidgelves/NoxuraSSH2
 #   export SSHPLUS_GH_USER_REPO="usuario/repo"
 #   export SSHPLUS_GH_BRANCH="main"
-SSHPLUS_GH_USER_REPO="${SSHPLUS_GH_USER_REPO:-Davidgelves/NoxuraSSH}"
+SSHPLUS_GH_USER_REPO="${SSHPLUS_GH_USER_REPO:-Davidgelves/NoxuraSSH2}"
 case "${SSHPLUS_GH_USER_REPO}" in
-usuario/tu-repo|tu_usuario/tu_repo) SSHPLUS_GH_USER_REPO="Davidgelves/NoxuraSSH" ;;
+usuario/tu-repo|tu_usuario/tu_repo) SSHPLUS_GH_USER_REPO="Davidgelves/NoxuraSSH2" ;;
 esac
 SSHPLUS_GH_BRANCH="${SSHPLUS_GH_BRANCH:-main}"
 SSHPLUS_RAW="https://raw.githubusercontent.com/${SSHPLUS_GH_USER_REPO}/${SSHPLUS_GH_BRANCH}"

@@ -179,7 +179,7 @@ setup_websocket() {
   local ws_port="${1:-80}" redir_port="${2:-22}" raw tmp
   aptq python3 wget curl
   mkdir -p /etc/SSHPlus
-  raw="https://raw.githubusercontent.com/${SSHPLUS_GH_USER_REPO:-Davidgelves/NoxuraSSH}/${SSHPLUS_GH_BRANCH:-main}"
+  raw="https://raw.githubusercontent.com/${SSHPLUS_GH_USER_REPO:-Davidgelves/NoxuraSSH2}/${SSHPLUS_GH_BRANCH:-main}"
   tmp="/etc/SSHPlus/wsproxy.py.new"
   rm -f "${tmp}"
   if command -v wget >/dev/null 2>&1; then
